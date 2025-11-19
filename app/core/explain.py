@@ -18,7 +18,7 @@ class Explain:
             )
             self.model.eval()
     
-    def predict_and_explain(self, text: str):
+    def explain(self, text: str):
         self._load()
         inputs = self.tokenizer(text, return_tensors="pt", truncation=True, max_length=512)
 
